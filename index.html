@@ -3,11 +3,24 @@
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="stylesheet" href="stylesheet.css"/>
+    <link rel="stylesheet" href="./src/style.css"/>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Vite + JS</title>
+    <title>JavaScript App Background Color Switcher</title>
   </head>
   <body>
-    <div id="app"></div>
-    <script type="module" src="/src/main.js"></script>
+    <div id="app" class="canvas">
+      <h1> Color Scheme Switcher</h1>
+      <span class="button" id="grey"></span>
+      <span class="button" id="red"></span>
+      <span class="button" id="white"></span>
+      <span class="button" id="yellow"></span>
+      <span class="button" id="blue"></span>
+      <h2>
+        Try clicking on any of the above buttons
+        <span>to change the color of the background!</span>
+      </h2>
+    </div>
+    <script src="/src/main.js"></script>
   </body>
 </html>
